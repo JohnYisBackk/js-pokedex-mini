@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Pokédex Mini PRO - Explore Pokemon, discover their types and abilities, and save your favorites."
+    />
+
+    <!-- ========================================== -->
+    <!-- GOOGLE FONTS -->
+    <!-- ========================================== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- ========================================== -->
+    <!-- LUCIDE ICONS -->
+    <!-- ========================================== -->
+    <script
+      src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"
+      defer
+    ></script>
+    <script src="script.js" defer></script>
+    <title>Pokedex Mini | Discover Your Next Pokémon</title>
+  </head>
+  <body>
+    <div class="app-wrapper">
+      <!-- ========================================== -->
+      <!-- HEADER -->
+      <!-- ========================================== -->
+
+      <header class="header">
+        <a href="#" class="logo">
+          <div class="logo-image">
+            <img src="assets/logo-image.png" alt="logo pokeball" />
+          </div>
+
+          <h2>Pokedex Mini <span>PRO</span></h2>
+        </a>
+
+        <nav class="nav">
+          <a href="#" class="nav-link active">
+            <i data-lucide="house"></i>
+            Pokemon
+          </a>
+
+          <a href="#" class="nav-link">
+            <i data-lucide="heart"></i>
+            Favorites
+          </a>
+        </nav>
+
+        <button
+          type="button"
+          class="theme-btn"
+          id="themeBtn"
+          aria-label="Toggle theme"
+          aria-pressed="false"
+        >
+          <i data-lucide="moon"></i>
+
+          <span class="theme-switch">
+            <span class="theme-switch-thumb"></span>
+          </span>
+
+          <i data-lucide="sun"></i>
+        </button>
+      </header>
+
+      <!-- ========================================== -->
+      <!-- HERO SECTION -->
+      <!-- ========================================== -->
+
+      <section class="hero-section">
+        <div class="hero-content">
+          <h1>Discover Your Next <span>Pokemon.</span></h1>
+          <p>
+            Explore a growing collection of unique creatures, search by name,
+            and filter by type to find your favorites.
+          </p>
+        </div>
+      </section>
+
+      <!-- ========================================== -->
+      <!-- MAIN CONTENT -->
+      <!-- ========================================== -->
+
+      <main class="main-content">
+        <!-- ========================================== -->
+        <!-- SEARCH & FILTERS -->
+        <!-- ========================================== -->
+
+        <section class="filters-section">
+          <div class="search-box">
+            <i data-lucide="search"></i>
+            <input
+              type="text"
+              id="searchInput"
+              placeholder="Search pokemon..."
+              autocomplete="off"
+            />
+          </div>
+
+          <div class="filters-box">
+            <button type="button" class="filter-btn active" data-type="all">
+              <i data-lucide="layout-grid"></i>
+              All
+            </button>
+
+            <button type="button" class="filter-btn" data-type="fire">
+              <i data-lucide="flame"></i>
+              Fire
+            </button>
+
+            <button type="button" class="filter-btn" data-type="water">
+              <i data-lucide="droplet"></i>
+              Water
+            </button>
+
+            <button type="button" class="filter-btn" data-type="grass">
+              <i data-lucide="leaf"></i>
+              Grass
+            </button>
+
+            <button type="button" class="filter-btn" data-type="electric">
+              <i data-lucide="zap"></i>
+              Electric
+            </button>
+          </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- POKEMON LIBRARY -->
+        <!-- ========================================== -->
+
+        <section class="pokemon-section">
+          <div class="pokemon-header">
+            <h2>Pokemon Library</h2>
+
+            <span id="pokemonCountValue">0 Results</span>
+          </div>
+
+          <div class="pokemon-grid" id="pokemonGrid">
+            <!-- THIS WILL BE GENERATED IN JS -->
+          </div>
+        </section>
+      </main>
+
+      <!-- ========================================== -->
+      <!-- FOOTER -->
+      <!-- ========================================== -->
+
+      <footer class="footer">
+        <div class="footer-logo-content">
+          <a href="#" class="footer-logo">
+            <div class="logo-image">
+              <img src="assets/logo-image.png" alt="logo pokeball" />
+            </div>
+
+            <h2>Pokedex Mini <span>PRO</span></h2>
+          </a>
+        </div>
+
+        <div class="footer-content">
+          <p>A mini Pokedex web app • Explore • Collect • Favorite</p>
+        </div>
+      </footer>
+
+      <!-- ========================================== -->
+      <!-- POKEMON DETAILS MODAL -->
+      <!-- ========================================== -->
+
+      <div class="pokemon-modal-overlay" id="pokemonModalOverlay">
+        <div
+          class="pokemon-modal"
+          id="pokemonModal"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Pokemon details"
+        >
+          <!-- MODAL HEADER -->
+          <div class="modal-header">
+            <span class="modal-label">Pokémon Details</span>
+
+            <button
+              type="button"
+              class="modal-close-btn"
+              id="modalCloseBtn"
+              aria-label="Close details"
+            >
+              <i data-lucide="x"></i>
+            </button>
+          </div>
+
+          <!-- DYNAMIC CONTENT -->
+          <div class="modal-content" id="modalContent">
+            <!-- THIS WILL BE GENERATED IN JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
