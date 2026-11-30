@@ -6,7 +6,7 @@ Explore Pokémon, search by name, filter by type, save your favorites, and view 
 
 ### 🌐 Live Demo
 
-**[View Live Demo]()**
+**[View Live Demo](https://johnyisbackk.github.io/js-pokedex-mini/)**
 
 ### 📸 Preview
 
@@ -53,7 +53,7 @@ This project helped me strengthen my understanding of:
 
 1. Clone the repository:
 
-   `git clone https://github.com/JohnyIsBackk/js-pokedex-mini-pro.git`
+   `git clone https://github.com/JohnyIsBackk/js-pokedex-mini.git`
 
 2. Open the project directory.
 
